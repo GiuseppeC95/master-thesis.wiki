@@ -5,8 +5,18 @@ Questo repository è punto di riferimento della ricerca condotta da [Yeerida Ita
 L'ambito della ricerca riguarda lo sviluppo di strumenti per la manipolazione avanzata di testi, riconoscimento entità e linked data in ambito letterario.
 
 ## Obiettivi
-Di seguito vengono elencati gli obiettivi del progetto di ricerca, in ordine di complessità:
-* * 
+Di seguito vengono elencati gli obiettivi del progetto di ricerca, in ordine di complessità
+* **Tokenizzazione di un singolo testo**, ovvero la suddivisione delle informazioni testuali in porzioni più piccole (_tokens_). L'operazione deve tener conto dell'aspetto sintattico dell'informazione, che varia in base alla lingua. E'inoltre necessario prendere dimestichezza con tecniche di estrazione del contenuto testuale da diversi formati.  
+* **Creazione motore di ricerca testuale semplice**, in cui si cerca la corrispondenza biunivoca tra parola/frase cercata e testo da analizzare.  
+* **Riconoscimento entità**, ovvero l'analisi del contenuto letterario sotto diversi aspetti (sintattico, morfologico, lessicale).  
+* **Creazione motore di ricerca per entità**, il cui funzionamento si basi su meccanismi di machine learning o un dizionario (ad esempio Wikipedia).  
+    > **ESEMPIO:** Cercando la parola _"angelo"_, il motore di ricerca può trovare i passaggi del testo in cui in compare la parola, oppure dei passaggi che riportano una descrizione o un'allusione al significato della parola _"angelo"_. 
+* **Creazione relazioni fra entità e Linked Data**, potenziando il riconoscimento delle entità e permettendo la relazione di entità fra testi diversi.
+ 
+    >**ESEMPIO:** Capacità di individuare [citazionismi](http://www.treccani.it/vocabolario/citazionismo/) oltre che vere e proprie citazioni letterarie.  
+
+
+
 ## Tools
 For this project is used the book [Taming Text](https://www.manning.com/books/taming-text) as a reference.
 GitHub is also the main tool for reporting and discuss the source code that will be produce during this research.
