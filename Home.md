@@ -1,6 +1,6 @@
 Benvenuto nella Wiki di master-thesis!
 
-Questo repository è punto di riferimento della ricerca condotta da [Yeerida Italia S.r.l.](https://www.yeerida.com/it/home) in collaborazione con "Nexa Center for Internet & Society" del Politecnico di Torino.
+Questo repository è punto di riferimento della ricerca condotta da [Yeerida Italia S.r.l.](https://www.yeerida.com/it/home) in collaborazione con [Nexa Center for Internet & Society](https://nexa.polito.it/) del Politecnico di Torino.
 
 L'ambito della ricerca riguarda lo sviluppo di strumenti per la manipolazione avanzata di testi, riconoscimento entità e linked data in ambito letterario.
 
