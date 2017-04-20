@@ -2,7 +2,7 @@ Benvenuto nella Wiki di master-thesis!
 
 Questo repository è punto di riferimento della ricerca condotta da [Yeerida Italia S.r.l.](https://www.yeerida.com/it/home) in collaborazione con [Nexa Center for Internet & Society](https://nexa.polito.it/) del Politecnico di Torino.
 
-L'ambito della ricerca riguarda lo sviluppo di strumenti per la manipolazione avanzata di testi, riconoscimento entità e linked data in ambito letterario.
+La ricerca prevede l'utilizzo di strumenti per la manipolazione avanzata di testi, riconoscimento entità e linked data in ambito letterario.
 
 ## Obiettivi
 Di seguito vengono elencati gli obiettivi del progetto di ricerca, in ordine di complessità.
@@ -17,9 +17,6 @@ Di seguito vengono elencati gli obiettivi del progetto di ricerca, in ordine di 
 -  - [ ] **Creazione relazioni fra entità e Linked Data**, potenziando il riconoscimento delle entità e permettendo la relazione di entità fra testi diversi.   
       >**ESEMPIO:** Capacità di individuare [citazionismi](http://www.treccani.it/vocabolario/citazionismo/) oltre che vere e proprie citazioni letterarie.  
 
-
-
 ## Tools
-For this project is used the book [Taming Text](https://www.manning.com/books/taming-text) as a reference.
-GitHub is also the main tool for reporting and discuss the source code that will be produce during this research.
-
+Il progetto è sviluppato attraverso le conoscenze del libro di testo [Taming Text](https://www.manning.com/books/taming-text).
+GitHub invece è lo strumento principale per riportare i risultati di ricerca e discutere il codice sorgente sviluppato durante il tirocinio.
