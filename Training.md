@@ -8,7 +8,7 @@ OpenNLP mette a disposizione dei command tool o delle API per effettuare il trai
 * [Corpus Paisà](http://www.corpusitaliano.it), fonte linguistica utilizzata per il training
 * Librerie [OpenNLP](https://opennlp.apache.org/) Tools (versione 1.7.2), implementate nel progetto come [dipendenze maven](https://opennlp.apache.org/maven-dependency.html) nel file pom.xml.
 
-## Preparazione al training
+### Preparazione al training
 Il corpus Paisà è disponibile nel formato CONLL e avrà quindi la seguenti caratteristiche:
 
 * i file contengono una o più frasi separate da una riga vuota;
