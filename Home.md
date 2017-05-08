@@ -19,7 +19,16 @@ Di seguito vengono elencati gli obiettivi del progetto di ricerca, in ordine di 
 * - [ ] **Creazione motore di ricerca per entità**, il cui funzionamento si basi su meccanismi di machine learning o un dizionario (ad esempio Wikipedia).  
     >**ESEMPIO:** Cercando la parola _"angelo"_, il motore di ricerca può trovare i passaggi del testo in cui in compare la parola, oppure dei passaggi che riportano una descrizione o un'allusione al significato della parola _"angelo"_.
 -  - [ ] **Creazione relazioni fra entità e Linked Data**, potenziando il riconoscimento delle entità e permettendo la relazione di entità fra testi diversi.   
-      >**ESEMPIO:** Capacità di individuare [citazionismi](http://www.treccani.it/vocabolario/citazionismo/) oltre che vere e proprie citazioni letterarie.  
+      >**ESEMPIO:** Capacità di individuare [citazionismi](http://www.treccani.it/vocabolario/citazionismo/) oltre che vere e proprie citazioni letterarie.
+
+## Next TODOs
+15/05/2017
+* Individuazione di ulteriori Corpora (e individuare i riferimenti) (GC).
+* Definire la mail di contatto (GC, GF, FB).
+* Mail per un incontro il 22 maggio (GC).
+* Test del convertitore di OpenNLP per la conversione di Corpora (GC).
+* Training del modello di OpenNLP e test su disco (GC). Se questo non va, vedere cosa può fare Nexa (GF).
+* Test con un articolo a casa (GC).
 
 ## Tools
 Il progetto è sviluppato attraverso le conoscenze del libro di testo [Taming Text](https://www.manning.com/books/taming-text).
