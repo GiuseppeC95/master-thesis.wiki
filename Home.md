@@ -6,14 +6,18 @@ La ricerca prevede l'utilizzo di strumenti per la manipolazione avanzata di test
 
 ## Obiettivi
 Di seguito vengono elencati gli obiettivi del progetto di ricerca, in ordine di complessità.
-* - [X] **Tokenizzazione di un singolo testo**, ovvero la suddivisione delle informazioni testuali in porzioni più piccole (_tokens_). L'operazione deve tener conto dell'aspetto sintattico dell'informazione, che varia in base alla lingua. E'inoltre necessario prendere dimestichezza con tecniche di estrazione del contenuto testuale da diversi formati.  
-    > **ESEMPIO:**  
-![](https://raw.githubusercontent.com/GiuseppeC95/master-thesis/master/wiki/Esempio%20Tokenizzazione%20whitespace.png) 
-    ![](https://raw.githubusercontent.com/GiuseppeC95/master-thesis/master/wiki/Esempio%20OpenNLP%20EnglishTokenizer.png)
+* - [X] **Operazioni basilari di NLP**, quali:  
+    * **Tokenizzazione di un singolo testo**, ovvero la suddivisione delle informazioni testuali in porzioni più piccole (_tokens_). L'operazione deve tener conto dell'aspetto sintattico dell'informazione, che varia in base alla lingua. E'inoltre necessario prendere dimestichezza con tecniche di estrazione del contenuto testuale da diversi formati.  
+        > **ESEMPIO:**  
+![](https://raw.githubusercontent.com/GiuseppeC95/master-thesis/master/wiki/Esempio%20Tokenizzazione%20whitespace.png)  
+    ![](https://raw.githubusercontent.com/GiuseppeC95/master-thesis/master/wiki/Esempio%20OpenNLP%20EnglishTokenizer.png)  
+    * **Part-of-Speech Tagging**: analisi grammaticale eseguita taggando ogni token secondo dei tagset.
+    * **[Stemming](https://it.wikipedia.org/wiki/Stemming)**
+    * **Rilevazione delle frasi**
 * - [ ] **Creazione motore di ricerca testuale semplice**, in cui si cerca la corrispondenza biunivoca tra parola/frase cercata e testo da analizzare.  
 * - [ ] **Riconoscimento entità**, ovvero l'analisi del contenuto letterario sotto diversi aspetti (sintattico, morfologico, lessicale).  
 * - [ ] **Creazione motore di ricerca per entità**, il cui funzionamento si basi su meccanismi di machine learning o un dizionario (ad esempio Wikipedia).  
-      > **ESEMPIO:** Cercando la parola _"angelo"_, il motore di ricerca può trovare i passaggi del testo in cui in compare la parola, oppure dei passaggi che riportano una descrizione o un'allusione al significato della parola _"angelo"_.  
+    >**ESEMPIO:** Cercando la parola _"angelo"_, il motore di ricerca può trovare i passaggi del testo in cui in compare la parola, oppure dei passaggi che riportano una descrizione o un'allusione al significato della parola _"angelo"_.
 -  - [ ] **Creazione relazioni fra entità e Linked Data**, potenziando il riconoscimento delle entità e permettendo la relazione di entità fra testi diversi.   
       >**ESEMPIO:** Capacità di individuare [citazionismi](http://www.treccani.it/vocabolario/citazionismo/) oltre che vere e proprie citazioni letterarie.  
 
